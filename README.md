@@ -26,3 +26,5 @@ I develop modern websites and digital solutions with a focus on professional des
 
 ## Goals
 My goal is to create high-quality websites and digital products while continuously improving my software development skills.
+
+Ich baue gerade eine Website für einen Burger-Lieferservice, die fast fertig ist. Außerdem habe ich Websites für einen Sportverein und den Burgerladen gemacht. Nebenbei probiere ich für mich selbst an DJ-Mixes und Übergängen herum — vielleicht teile ich das später mal.
